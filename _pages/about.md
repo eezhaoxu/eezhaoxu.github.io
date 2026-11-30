@@ -117,11 +117,16 @@ Another significant contribution is his work on the intelligent management of de
 
 # 📚 Selected Publications
 
+## Representative Recent Publications
+
+1. J. Ruan, Y. Li, C. Gu, Y. Jia, J. Wang, Z. Hu, Z. Xu, H. Su, T. T. Lie, and J. Song, "[Long-horizon resilience of power systems under climate change](https://www.nature.com/articles/s44287-026-00322-6)," *Nature Reviews Electrical Engineering*, vol. 3, no. 10, pp. 651–662, Oct. 2026, doi: 10.1038/s44287-026-00322-6.
+2. J. Ruan, Z. Xu, and H. Su, "[Towards interdisciplinary integration of electrical engineering and earth science](https://www.nature.com/articles/s44287-024-00042-9)," *Nature Reviews Electrical Engineering*, vol. 1, no. 5, pp. 278–279, May 2024, doi: 10.1038/s44287-024-00042-9.
+
 ## Representative Earlier Publications
 
-1. F. Li, W. Qiao, H. Sun, H. Wan, J. Wang, Y. Xia, Z. Xu, and P. Zhang, "[Smart transmission grid: vision and framework](https://ieeexplore.ieee.org/document/5535240)," *IEEE Transactions on Smart Grid*, vol. 1, no. 2, pp. 168–177, Sep. 2010, doi: 10.1109/TSG.2010.2053726. (SCI Highly Cited Paper)
-2. C. Wan, Z. Xu, P. Pinson, Z. Y. Dong, and K. P. Wong, "[Probabilistic forecasting of wind power generation using extreme learning machine](https://ieeexplore.ieee.org/document/6665108)," *IEEE Transactions on Power Systems*, vol. 29, no. 3, pp. 1033–1044, May 2014, doi: 10.1109/TPWRS.2013.2287871. (SCI Highly Cited Paper)
-3. C. Wan, Z. Xu, P. Pinson, Z. Y. Dong, and K. P. Wong, "[Optimal prediction intervals of wind power generation](https://ieeexplore.ieee.org/document/6662465)," *IEEE Transactions on Power Systems*, vol. 29, no. 3, pp. 1166–1174, May 2014, doi: 10.1109/TPWRS.2013.2288100. (SCI Highly Cited Paper)
+1. F. Li, W. Qiao, H. Sun, H. Wan, J. Wang, Y. Xia, Z. Xu, and P. Zhang, "[Smart transmission grid: vision and framework](https://ieeexplore.ieee.org/document/5535240)," *IEEE Transactions on Smart Grid*, vol. 1, no. 2, pp. 168–177, Sep. 2010, doi: 10.1109/TSG.2010.2053726. 
+2. C. Wan, Z. Xu, P. Pinson, Z. Y. Dong, and K. P. Wong, "[Probabilistic forecasting of wind power generation using extreme learning machine](https://ieeexplore.ieee.org/document/6665108)," *IEEE Transactions on Power Systems*, vol. 29, no. 3, pp. 1033–1044, May 2014, doi: 10.1109/TPWRS.2013.2287871. 
+3. C. Wan, Z. Xu, P. Pinson, Z. Y. Dong, and K. P. Wong, "[Optimal prediction intervals of wind power generation](https://ieeexplore.ieee.org/document/6662465)," *IEEE Transactions on Power Systems*, vol. 29, no. 3, pp. 1166–1174, May 2014, doi: 10.1109/TPWRS.2013.2288100. 
 4. Z. Xu, J. Østergaard, and M. Togeby, "[Demand as frequency controlled reserve](https://ieeexplore.ieee.org/document/5608535)," *IEEE Transactions on Power Systems*, vol. 26, no. 3, pp. 1062–1071, Aug. 2011, doi: 10.1109/TPWRS.2010.2080293.
 5. Z. Xu, Z. Y. Dong, and K. P. Wong, "[A hybrid planning method for transmission networks in a deregulated environment](https://ieeexplore.ieee.org/document/1626399)," *IEEE Transactions on Power Systems*, vol. 21, no. 2, pp. 925–932, May 2006, doi: 10.1109/TPWRS.2006.873134.
 
