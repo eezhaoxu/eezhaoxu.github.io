@@ -122,6 +122,7 @@ Another significant contribution is his work on the intelligent management of de
 1. J. Ruan, Y. Li, C. Gu, Y. Jia, J. Wang, Z. Hu, Z. Xu, H. Su, T. T. Lie, and J. Song, "[Long-horizon resilience of power systems under climate change](https://www.nature.com/articles/s44287-026-00322-6)," *Nature Reviews Electrical Engineering*, vol. 3, no. 10, pp. 651–662, Oct. 2026, doi: 10.1038/s44287-026-00322-6.
 2. J. Ruan, Z. Xu, and H. Su, "[Towards interdisciplinary integration of electrical engineering and earth science](https://www.nature.com/articles/s44287-024-00042-9)," *Nature Reviews Electrical Engineering*, vol. 1, no. 5, pp. 278–279, May 2024, doi: 10.1038/s44287-024-00042-9.
 
+
 ## Representative Earlier Publications
 
 1. F. Li, W. Qiao, H. Sun, H. Wan, J. Wang, Y. Xia, Z. Xu, and P. Zhang, "[Smart transmission grid: vision and framework](https://ieeexplore.ieee.org/document/5535240)," *IEEE Transactions on Smart Grid*, vol. 1, no. 2, pp. 168–177, Sep. 2010, doi: 10.1109/TSG.2010.2053726. 
