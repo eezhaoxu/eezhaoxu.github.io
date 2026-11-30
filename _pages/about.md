@@ -105,7 +105,7 @@ Another significant contribution is his work on the intelligent management of de
 
 ## Awards
 
-- *2017*: 1st-class State Natural Science Award (SNSA), Ministry of Education, China
+- *2017*: First-class State Natural Science Award (SNSA), Ministry of Education, China
 - *2025*: Second-Class Nature Science Award, Guangdong Province, China
 - *2022*: Second-Class Electric Power Science and Technology Progress Award, Chinese Society for Electrical Engineering (CSEE)
 - *2023*: Gold Medal, 49th International Exhibition of Inventions, Geneva
