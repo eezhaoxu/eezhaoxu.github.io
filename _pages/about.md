@@ -110,9 +110,7 @@ Another significant contribution is his work on the intelligent management of de
 - *2022*: Second-Class Electric Power Science and Technology Progress Award, Chinese Society for Electrical Engineering (CSEE)
 - *2023*: Gold Medal, 49th International Exhibition of Inventions, Geneva
 - *2022*: Bronze Medal, 48th International Exhibition of Inventions, Geneva
-<!-- - *2021*: Best Paper Award, IEEE IAS Industrial and Commercial Power System Asia Conference (IEEE IAS I&CPS Asia 2021), Chengdu
-- *2018*: Best Student Paper Award, IEEE Innovative Smart Grid Technology Conference (IEEE ISGT Asia), Singapore
-- *2014*: Winner (one of the best five algorithms), IEEE Competition on Application of Modern Heuristic Optimization Algorithm for Solving Optimal Power Flow Problems, IEEE PES General Meeting, Washington -->
+
 
 <span class='anchor' id='selected-publications'></span>
 
