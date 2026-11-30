@@ -9,10 +9,10 @@ main:
   - title: "Academic Service"
     url: "/academic-service/"
 
-  - title: "Research Projects & Awards"
+  - title: "Projects and Awards"
     url: "/projects-awards/"
 
-  - title: "Selected Publications"
+  - title: "Publications"
     url: "/publications/"
 
   - title: "Opening"
