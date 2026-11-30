@@ -101,6 +101,7 @@ Another significant contribution is his work on the intelligent management of de
 
 - PI, China Southern Power Grid Company Ltd., "Research on the Identification of the Distribution Network Topology and Transformer-Household Relationship Based on Big Data and Graph Theory," CNY 2.5 Mil, Sep 2024 – Sep 2026
 - PI, China Southern Power Grid Company Ltd., "Research on Decomposition Gas Detection Technology of Lithium-ion Battery Storage based on Fiber Sensing & Laser Spectroscopy," CNY 1.75 Mil, 2024 – 2026
+- PI, China Southern Power Grid Company Ltd., "Inertia Analysis of New-Type Power Systems Considering Renewable Energy under Dual-Carbon Goals," CNY 3.573 Mil, Jul 2022 – Dec 2024
 - PI, EMSD HKSAR Government, "The Research and Development of Solar Energy Performance Management System," HKD 2.412 Mil, Oct 2020 – Dec 2021
 
 ## Awards
