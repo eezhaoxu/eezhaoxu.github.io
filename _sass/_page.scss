@@ -78,6 +78,12 @@
     font-size: 1em;
   }
 
+  p, li, dd, blockquote {
+    text-align: justify;
+    text-justify: inter-word;
+    overflow-wrap: break-word;
+  }
+
   /* paragraph indents */
   p {
     margin: 0 0 0.9em;
