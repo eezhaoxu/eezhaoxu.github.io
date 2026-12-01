@@ -4,7 +4,7 @@ title: "Academic Service"
 author_profile: true
 ---
 
-# 🛠️ Academic Service
+# Academic Service
 
 ## Editorial
 

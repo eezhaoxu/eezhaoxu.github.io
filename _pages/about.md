@@ -18,6 +18,6 @@ His research interests include power system operation under uncertainties, renew
   <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=iChGwJjXnJ_leKcaIR8f0Vsx2y3lUQmjHvWusL573VM&cl=ffffff&w=a"></script>
 </div>
 
-<div style="text-align: right; margin-top: 1em; color: #6e6e6e; font-size: 0.85em;">
-  Updated on November 13, 2026
+<div style="text-align: right; margin-top: 1em; color: #64748b; font-size: 0.85em;">
+  Last updated: {{ site.time | date: "%B %d, %Y" }}
 </div>

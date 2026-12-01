@@ -4,7 +4,7 @@ title: "Opening"
 author_profile: true
 ---
 
-# 💼 Opening
+# Opening
 
 I am looking for Post Docs and Ph.D. students with self-motivation and strong interests in power and energy areas, which include but are not limited to:
 

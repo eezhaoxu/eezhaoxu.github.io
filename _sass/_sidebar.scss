@@ -40,7 +40,7 @@
 
   p, li {
     font-family: $sans-serif;
-    font-size: $type-size-6;
+    font-size: 0.9rem;
     line-height: 1.5;
   }
 
@@ -97,8 +97,9 @@
     border-radius: 50%;
 
     @include breakpoint($large) {
-      padding: 5px;
+      padding: 4px;
       border: 1px solid $border-color;
+      box-shadow: 0 2px 8px rgba(#000, 0.06);
     }
   }
 }
@@ -134,14 +135,18 @@
   }
   font-family: $sans-serif;
   font-size: $type-size-4;
+  font-weight: 700;
+  color: $darker-gray;
 }
 
 .author__bio {
   margin: 0;
+  color: $gray;
+  line-height: 1.45;
 
   @include breakpoint($large) {
-    margin-top: 10px;
-    margin-bottom: 20px;
+    margin-top: 8px;
+    margin-bottom: 18px;
   }
 }
 
@@ -244,11 +249,12 @@
     padding-top: 2px;
     padding-bottom: 2px;
     color: inherit;
-    font-size: $type-size-5;
+    font-size: 0.9rem;
     text-decoration: none;
 
     &:hover {
-      text-decoration: underline;
+      color: $link-color;
+      text-decoration: none;
     }
   }
 }

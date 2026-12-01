@@ -4,7 +4,7 @@ title: "Research"
 author_profile: true
 ---
 
-# 🔬 Research
+# Research
 
 Three of his most significant contributions are highlighted below.
 

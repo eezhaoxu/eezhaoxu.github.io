@@ -4,7 +4,7 @@ title: "Biography"
 author_profile: true
 ---
 
-# 🎓 Biography
+# Biography
 
 ## Appointments
 

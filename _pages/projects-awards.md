@@ -4,7 +4,7 @@ title: "Projects and Awards"
 author_profile: true
 ---
 
-# 🏆 Projects and Awards
+# Projects and Awards
 
 ## Research Projects
 
@@ -45,7 +45,7 @@ author_profile: true
 ## Awards
 
 - *2017*: First-class State Natural Science Award (SNSA), Ministry of Education, China
-- *2025*: Second-Class Nature Science Award, Guangdong Province, China
+- *2025*: Second-Class Natural Science Award, Guangdong Province, China
 - *2022*: Second-Class Electric Power Science and Technology Progress Award, Chinese Society for Electrical Engineering (CSEE)
 - *2023*: Gold Medal, 49th International Exhibition of Inventions, Geneva
 - *2022*: Bronze Medal, 48th International Exhibition of Inventions, Geneva
